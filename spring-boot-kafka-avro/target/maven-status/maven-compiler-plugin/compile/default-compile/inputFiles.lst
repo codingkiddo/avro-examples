@@ -1,0 +1,5 @@
+/Users/vinodkumarm/Documents/Technologies/Airties/avro-examples/spring-boot-kafka-avro/src/main/java/com/codingkiddo/avro/Application.java
+/Users/vinodkumarm/Documents/Technologies/Airties/avro-examples/spring-boot-kafka-avro/src/main/java/com/codingkiddo/avro/consumer/UserConsumer.java
+/Users/vinodkumarm/Documents/Technologies/Airties/avro-examples/spring-boot-kafka-avro/src/main/java/com/codingkiddo/avro/producer/UserProducer.java
+/Users/vinodkumarm/Documents/Technologies/Airties/avro-examples/spring-boot-kafka-avro/src/main/java/com/codingkiddo/avro/web/UserController.java
+/Users/vinodkumarm/Documents/Technologies/Airties/avro-examples/spring-boot-kafka-avro/target/generated-sources/avro/com/codingkiddo/avro/schema/User.java

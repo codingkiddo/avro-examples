@@ -1,0 +1,7 @@
+com/codingkiddo/avro/producer/UserProducer.class
+com/codingkiddo/avro/web/UserController.class
+com/codingkiddo/avro/Application.class
+com/codingkiddo/avro/schema/User.class
+com/codingkiddo/avro/consumer/UserConsumer.class
+com/codingkiddo/avro/schema/User$Builder.class
+com/codingkiddo/avro/web/UserController$UserDto.class
